@@ -1,0 +1,124 @@
+# Default Resource Pack Configuration
+# This is an example info.yml for creating a PhiKotSim resource pack
+
+# ===== Basic Metadata =====
+name: "Default Resource Pack"
+version: "1.0.0"
+author: "PhiKotSim Team"
+description: "Default resource pack with classic Phigros style"
+
+# ===== Note Scaling =====
+# Multiplier for note textures [width, height]
+# 0.25 = 25% of original size
+noteScale: [0.25, 0.25]
+
+# ===== Hit Effect Configuration =====
+# Grid dimensions for hit_fx.png sprite sheet [columns, rows]
+# Example: 6 columns × 10 rows = 60 frames total
+hitFx: [6, 10]
+
+# Duration of hit effect animation in seconds
+hitFxDuration: 0.42
+
+# Scale multiplier for hit effects
+hitFxScale: 1.0
+
+# Rotate hit effects with judge line
+hitFxRotate: false
+
+# Tint hit effects based on judgment (Perfect/Good)
+hitFxTinted: true
+
+# Hide particle burst effects
+hideParticles: false
+
+# ===== Colors (0xAARRGGBB format) =====
+# Perfect judgment color (gold with alpha)
+# Format: 0xAARRGGBB where AA=alpha, RR=red, GG=green, BB=blue
+colorPerfect: 0xFFECECA0
+
+# Good judgment color (blue with alpha)
+colorGood: 0xB4E1FFEB
+
+# ===== Hold Note Atlas Configuration =====
+# Normal hold atlas [tailHeight, headHeight] in pixels
+# hold.png layout from top to bottom: tail | body | head
+holdAtlas: [50, 50]
+
+# Highlighted hold atlas (multi-hit variant)
+holdAtlasMH: [50, 110]
+
+# Keep head sprite visible during hold
+holdKeepHead: false
+
+# Repeat body texture instead of stretching
+holdRepeat: false
+
+# Use compact rendering mode
+holdCompact: true
+
+# ===== File Requirements =====
+# This resource pack should contain these files:
+#
+# Textures (PNG format):
+#   - click.png       (tap note)
+#   - click_mh.png    (highlighted tap)
+#   - drag.png        (drag note)
+#   - drag_mh.png     (highlighted drag)
+#   - flick.png       (flick note)
+#   - flick_mh.png    (highlighted flick)
+#   - hold.png        (hold note atlas)
+#   - hold_mh.png     (highlighted hold atlas)
+#   - hit_fx.png      (hit effect sprite sheet)
+#
+# Sound Effects (OGG format recommended):
+#   - click.ogg       (tap sound)
+#   - drag.ogg        (drag sound)
+#   - flick.ogg       (flick sound)
+#   - ending.ogg      (song ending sound)
+#
+# All files should be packaged in a ZIP file along with this info.yml
+
+# ===== Color Reference =====
+# Common colors in 0xAARRGGBB format:
+#
+# Gold (Perfect):     0xFFFFD700
+# Blue (Good):        0xFF00BFFF
+# Red (Miss):         0xFFFF4444
+# White (Full):       0xFFFFFFFF
+# Semi-transparent:   0x80FFFFFF (50% opacity)
+#
+# To create custom colors:
+# 1. Choose RGB values (0-255 each)
+# 2. Choose alpha (0-255, where 255 = fully opaque)
+# 3. Convert to hex: 0x[AA][RR][GG][BB]
+#
+# Example: Red with 75% opacity
+#   Alpha: 75% of 255 = 191 = 0xBF
+#   Red: 255 = 0xFF
+#   Green: 0 = 0x00
+#   Blue: 0 = 0x00
+#   Result: 0xBFFF0000
+
+# ===== Advanced Configuration Tips =====
+#
+# 1. Hit Effect Frames:
+#    - Total frames = gridX × gridY (e.g., 6×10 = 60 frames)
+#    - Frames play in row-major order (left→right, top→bottom)
+#    - Animation speed = totalFrames / hitFxDuration
+#
+# 2. Hold Note Rendering:
+#    - holdAtlas specifies where to split hold.png
+#    - Body section stretches to match hold duration
+#    - holdRepeat=true repeats body texture (better for patterns)
+#    - holdRepeat=false stretches body (better for gradients)
+#
+# 3. Note Scaling:
+#    - Larger values = bigger notes on screen
+#    - Different X/Y values create rectangular notes
+#    - Recommended range: 0.1 to 0.5
+#
+# 4. Performance:
+#    - Smaller texture sizes = better performance
+#    - Fewer hit effect frames = less memory usage
+#    - OGG audio format recommended for size/quality balance

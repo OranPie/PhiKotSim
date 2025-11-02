@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/resources" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/testResources" type="java-test-resource" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="KotlinJavaRuntime" level="project" />
+    <orderEntry type="library" name="json" level="project" />
+    <orderEntry type="library" name="yaml.snakeyaml" level="project" />
+    <orderEntry type="module-library">
+      <library>
+        <CLASSES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl" />
+        </SOURCES>
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl" recursive="false" />
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl" recursive="false" type="SOURCES" />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library>
+        <CLASSES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-glfw" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-glfw" />
+        </SOURCES>
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-glfw" recursive="false" />
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-glfw" recursive="false" type="SOURCES" />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library>
+        <CLASSES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-opengles" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-opengles" />
+        </SOURCES>
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-opengles" recursive="false" />
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-opengles" recursive="false" type="SOURCES" />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library>
+        <CLASSES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-stb" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-stb" />
+        </SOURCES>
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-stb" recursive="false" />
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-stb" recursive="false" type="SOURCES" />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library>
+        <CLASSES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-opengl" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-opengl" />
+        </SOURCES>
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-opengl" recursive="false" />
+        <jarDirectory url="file://$USER_HOME$/Downloads/lwjgl-3.3.3/lwjgl-opengl" recursive="false" type="SOURCES" />
+      </library>
+    </orderEntry>
+  </component>
+</module>

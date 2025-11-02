@@ -1,0 +1,148 @@
+# Resource Pack Configuration Template
+# This is an example configuration file for PhiKotSim resource packs
+
+# ============================================================
+# METADATA
+# ============================================================
+name: "Example Resource Pack"
+version: "1.0.0"
+author: "Your Name"
+description: "A beautiful resource pack for PhiKotSim"
+
+# ============================================================
+# NOTE CONFIGURATION
+# ============================================================
+
+# Note texture scaling (width multiplier, height multiplier)
+# Default: [0.25, 0.25]
+# Range: 0.1 - 2.0
+noteScale: [0.25, 0.25]
+
+# ============================================================
+# HIT EFFECT CONFIGURATION
+# ============================================================
+
+# Hit effect sprite atlas grid dimensions (columns, rows)
+# Total frames = columns * rows
+# Default: [6, 10] = 60 frames
+hitFx: [6, 10]
+
+# Hit effect animation duration in seconds
+# Default: 0.42 (420ms)
+# Range: 0.1 - 2.0
+hitFxDuration: 0.42
+
+# Hit effect scale multiplier
+# Default: 1.0
+# Range: 0.5 - 3.0
+hitFxScale: 1.0
+
+# Rotate hit effect with judge line rotation
+# Default: false
+hitFxRotate: false
+
+# Tint hit effect based on judgment accuracy
+# Default: true
+# When true, uses colorPerfect/colorGood
+# When false, uses original sprite colors
+hitFxTinted: true
+
+# Hide particle effects
+# Default: false
+hideParticles: false
+
+# ============================================================
+# COLOR CONFIGURATION
+# ============================================================
+
+# Colors are in 0xAARRGGBB hexadecimal format
+# AA = Alpha (00-FF, transparency)
+# RR = Red (00-FF)
+# GG = Green (00-FF)
+# BB = Blue (00-FF)
+
+# Perfect judgment color (yellow glow)
+# Default: 0xFFECECA0 = RGBA(255, 236, 160, 235)
+colorPerfect: 0xFFECECA0
+
+# Good judgment color (blue glow)
+# Default: 0xB4E1FFEB = RGBA(180, 225, 255, 235)
+colorGood: 0xB4E1FFEB
+
+# ============================================================
+# HOLD NOTE CONFIGURATION
+# ============================================================
+
+# Hold note atlas dimensions [tailHeight, headHeight] in pixels
+# The remaining pixels are used for the body section
+# Default: [50, 50]
+holdAtlas: [50, 50]
+
+# Multi-press hold note atlas dimensions (highlighted variant)
+# Default: [50, 110]
+holdAtlasMH: [50, 110]
+
+# Keep head sprite visible during hold
+# Default: false
+holdKeepHead: false
+
+# Repeat body texture instead of stretching
+# Default: false
+# When true: tiles the body section
+# When false: stretches the body section
+holdRepeat: false
+
+# Use compact hold note rendering
+# Default: true
+holdCompact: true
+
+# ============================================================
+# TEXTURE FILE NAMES
+# ============================================================
+# The following files are expected in the ZIP archive:
+#
+# Required textures:
+#   - click.png      : Tap note texture
+#   - drag.png       : Drag note texture
+#   - flick.png      : Flick note texture
+#   - hold.png       : Hold note atlas (vertical: tail|body|head)
+#
+# Optional highlighted variants (for multi-press):
+#   - click_mh.png   : Highlighted tap note
+#   - drag_mh.png    : Highlighted drag note
+#   - flick_mh.png   : Highlighted flick note
+#   - hold_mh.png    : Highlighted hold note atlas
+#
+# Hit effect:
+#   - hit_fx.png     : Hit effect sprite atlas (grid layout)
+#
+# Sound effects (optional):
+#   - click.ogg      : Tap note sound
+#   - drag.ogg       : Drag note sound
+#   - flick.ogg      : Flick note sound
+#   - ending.ogg     : Chart ending sound
+#
+# ============================================================
+
+# ============================================================
+# EXAMPLES
+# ============================================================
+
+# Larger notes with faster hit effects:
+# noteScale: [0.35, 0.35]
+# hitFxDuration: 0.3
+# hitFxScale: 1.2
+
+# Minimal hit effects:
+# hitFxScale: 0.7
+# hitFxTinted: false
+# hideParticles: true
+
+# Custom judgment colors:
+# colorPerfect: 0xFFFFD700  # Gold
+# colorGood: 0xFF87CEEB     # Sky blue
+
+# Repeating hold body:
+# holdRepeat: true
+# holdAtlas: [40, 40]
+# holdAtlasMH: [40, 90]
